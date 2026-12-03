@@ -1,6 +1,6 @@
 
 /* Section */
-.project-section {
+.project-box {
     background-color: rgb(61, 61, 255);
     padding: 30px;
     margin: 20px 0;
@@ -8,10 +8,16 @@
     border-radius: 10px;
 }
     
-.project-section {
+.project-box {
     background-color: rgb(95, 255, 255);
     padding: 30px;
     margin: 20px 0;
     border: 2px solid rgb(0, 234, 255);
     border-radius: 10px;
+}
+
+body {
+    margin: 0%;
+    height: 100vh;
+    background-color: green;
 }
