@@ -27,3 +27,10 @@ body {
     overflow: hidden;
     box-sizing: border-box;
 }
+
+.button {
+    background-image: url("fnaf.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no repeat;
+}
