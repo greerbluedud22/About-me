@@ -22,9 +22,16 @@ body {
 }
 
 
-.img {
-    width: 200px;
+.shake {
+    width: 250px;
     max-width: 100%;
     height: auto;
-    border:10px;
+    display: block;
+    margin: 0 auto;
+}
+
+
+.project-box {
+    overflow: hidden;
+    box-sizing: border-box;
 }
